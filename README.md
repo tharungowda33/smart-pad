@@ -1,4 +1,4 @@
-# SmartPad — Universal Notes Hub
+# SmartPad — Universal Notes Hub.
 
 **One home for all your notes.**
 
