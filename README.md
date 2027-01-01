@@ -1,6 +1,6 @@
 # SmartPad — Universal Notes Hub..
 
-**One home for all your notes.**
+**One home for all your notes.** 
 
 SmartPad is a modern, cross-device digital notebook designed to bring note-taking, handwriting, drawing and eventually notes from multiple notebook applications into one unified library.
 
